@@ -1,0 +1,22 @@
+customer_id,customer_name,occupation,monthly_income,kyc_status,total_spend,spend_to_income,risk_score,risk_tier,risk_reasons
+C0213,Arjun Nair,Consultant,87000,Pending,787505.43,1.52,90,High,spend is 1.52x monthly income; 4 flagged transactions; 64% in crypto/cash/gaming; 16 rapid repeat transactions; KYC pending
+C0259,Vivaan Gokhale,Student,16000,Completed,125540.78,1.32,90,High,spend is 1.32x monthly income; 3 flagged transactions; 52% of spend abroad; 52% in crypto/cash/gaming; 22 rapid repeat transactions
+C0095,Siddharth Das,Software Engineer,147000,Pending,1037811.81,1.19,86,High,spend is 1.19x monthly income; 5 flagged transactions; 25% of spend abroad; 36% in crypto/cash/gaming; 14 rapid repeat transactions; KYC pending
+C0180,Karan Joshi,Doctor,114000,Pending,1565512.60,2.31,85,High,spend is 2.31x monthly income; 10 flagged transactions; 62% of spend abroad; 21 rapid repeat transactions; KYC pending
+C0135,Karan Kulkarni,Business Owner,114000,Completed,1118299.70,1.65,82,High,spend is 1.65x monthly income; 4 flagged transactions; 45% of spend abroad; 32% in crypto/cash/gaming; 16 rapid repeat transactions
+C0189,Sunita Verma,Sales Manager,81000,Completed,519820.28,1.08,80,High,spend is 1.08x monthly income; 4 flagged transactions; 50% in crypto/cash/gaming; 14 rapid repeat transactions
+C0080,Aditi Das,Accountant,53000,Completed,257659.49,0.82,77,High,spend is 0.82x monthly income; 6 flagged transactions; 33% of spend abroad; 55% in crypto/cash/gaming; 20 rapid repeat transactions
+C0009,Pallavi Deshmukh,Doctor,216000,Completed,1785504.40,1.39,75,High,spend is 1.39x monthly income; 6 flagged transactions; 48% of spend abroad; 21 rapid repeat transactions
+C0032,Siddharth Deshmukh,Consultant,129000,Completed,871850.35,1.14,75,High,spend is 1.14x monthly income; 3 flagged transactions; 35% of spend abroad; 20 rapid repeat transactions
+C0159,Amit Gupta,Consultant,164000,Completed,1216407.80,1.25,72,High,spend is 1.25x monthly income; 2 flagged transactions; 36% in crypto/cash/gaming; 12 rapid repeat transactions
+C0151,Mohit Das,Freelancer,71000,Pending,387891.79,0.92,72,High,spend is 0.92x monthly income; 3 flagged transactions; 48% of spend abroad; 60% in crypto/cash/gaming; KYC pending
+C0295,Vivaan Malhotra,Software Engineer,173000,Completed,1281810.08,1.25,69,High,spend is 1.25x monthly income; 2 flagged transactions; 47% of spend abroad; 45% in crypto/cash/gaming; 20 rapid repeat transactions
+C0044,Nisha Sharma,Accountant,52000,Pending,196716.06,0.64,69,High,6 flagged transactions; 25% of spend abroad; 62% in crypto/cash/gaming; 20 rapid repeat transactions; KYC pending
+C0225,Akash Malhotra,Sales Manager,72000,Pending,420386.44,0.98,66,High,spend is 0.98x monthly income; 3 flagged transactions; 27% of spend abroad; 16 rapid repeat transactions; KYC pending
+C0140,Anita Joshi,Software Engineer,146000,Completed,882177.24,1.02,65,High,spend is 1.02x monthly income; 44% of spend abroad; 54% in crypto/cash/gaming; 14 rapid repeat transactions
+C0071,Shruti Singh,Trader,243000,Completed,592816.21,0.41,65,High,3 flagged transactions; 50% of spend abroad; 64% in crypto/cash/gaming; 11 rapid repeat transactions
+C0230,Tanvi Iyer,Sales Manager,88000,Completed,268898.46,0.51,65,High,4 flagged transactions; 51% of spend abroad; 47% in crypto/cash/gaming; 14 rapid repeat transactions
+C0085,Amit Rao,Business Owner,100000,Completed,445853.75,0.75,62,High,spend is 0.75x monthly income; 5 flagged transactions; 36% of spend abroad; 21 rapid repeat transactions
+C0165,Aditya Reddy,Data Analyst,98000,Completed,279203.83,0.48,59,High,4 flagged transactions; 18% of spend abroad; 51% in crypto/cash/gaming; 15 rapid repeat transactions
+C0073,Anjali Pillai,Software Engineer,62000,Completed,186871.65,0.51,59,High,2 flagged transactions; 18% of spend abroad; 53% in crypto/cash/gaming; 16 rapid repeat transactions
+C0075,Yash Pawar,HR Executive,45000,Completed,72868.66,0.27,59,High,2 flagged transactions; 25% of spend abroad; 55% in crypto/cash/gaming; 9 rapid repeat transactions

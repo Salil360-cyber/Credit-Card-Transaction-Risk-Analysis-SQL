@@ -1,0 +1,301 @@
+customer_id,customer_name,city,occupation,monthly_income,card_limit,kyc_status,customer_risk_level
+C0001,Tanvi Deshmukh,Mumbai,Bank Officer,74000,170000,Completed,Low
+C0002,Sunita Agarwal,Mumbai,Freelancer,56000,140000,Completed,Medium
+C0003,Anita Gupta,Delhi,HR Executive,39000,90000,Completed,Medium
+C0004,Sneha Iyer,Nagpur,Business Owner,207000,650000,Completed,Low
+C0005,Pallavi Gupta,Pune,Business Owner,193000,460000,Completed,Medium
+C0006,Abhishek Naidu,Hyderabad,Consultant,82000,270000,Completed,Low
+C0007,Sahil Menon,Pune,Software Engineer,152000,600000,Completed,Low
+C0008,Manoj Shah,Lucknow,Teacher,33000,110000,Completed,Low
+C0009,Pallavi Deshmukh,Bangalore,Doctor,216000,530000,Completed,Medium
+C0010,Divya Kulkarni,Bangalore,Freelancer,47000,110000,Completed,Medium
+C0011,Abhishek Kapoor,Delhi,Software Engineer,142000,360000,Completed,High
+C0012,Aarav Gokhale,Delhi,Teacher,55000,160000,Completed,Low
+C0013,Sneha Bose,Mumbai,HR Executive,70000,170000,Completed,Medium
+C0014,Nikhil Khan,Pune,Trader,100000,200000,Completed,Medium
+C0015,Tushar Joshi,Pune,HR Executive,45000,160000,Completed,Medium
+C0016,Vivaan Mehta,Pune,Software Engineer,111000,350000,Completed,Medium
+C0017,Deepak Singh,Kolkata,Accountant,48000,170000,Completed,Low
+C0018,Tushar Sharma,Delhi,Business Owner,238000,660000,Completed,Low
+C0019,Anita Menon,Pune,Trader,164000,400000,Completed,Medium
+C0020,Rajesh Gupta,Lucknow,Data Analyst,74000,240000,Completed,Low
+C0021,Rahul Gupta,Pune,HR Executive,62000,180000,Completed,Low
+C0022,Gaurav Das,Ahmedabad,Bank Officer,61000,160000,Completed,Low
+C0023,Swati Bhat,Hyderabad,Teacher,55000,200000,Completed,Low
+C0024,Aarav Pawar,Mumbai,Teacher,51000,200000,Completed,High
+C0025,Sunita Thakur,Indore,Teacher,53000,190000,Completed,Low
+C0026,Pranav Thakur,Bangalore,Sales Manager,119000,450000,Completed,High
+C0027,Priya Sharma,Delhi,Trader,191000,610000,Completed,Medium
+C0028,Divya Agarwal,Pune,Government Employee,71000,180000,Completed,Low
+C0029,Gaurav Iyer,Mumbai,Software Engineer,152000,560000,Completed,Low
+C0030,Neha Agarwal,Bangalore,Consultant,156000,540000,Completed,Medium
+C0031,Yash Sharma,Pune,Sales Manager,117000,270000,Completed,Low
+C0032,Siddharth Deshmukh,Mumbai,Consultant,129000,510000,Completed,Low
+C0033,Kiran Patil,Nagpur,Trader,130000,500000,Completed,Low
+C0034,Anjali Pawar,Delhi,Accountant,34000,90000,Completed,Low
+C0035,Pooja Jain,Pune,Consultant,193000,560000,Completed,High
+C0036,Sakshi Rao,Chennai,Government Employee,40000,110000,Pending,Low
+C0037,Rahul Jain,Bangalore,Business Owner,280000,840000,Completed,High
+C0038,Ishita Chatterjee,Nagpur,HR Executive,51000,130000,Completed,Low
+C0039,Aditya Gokhale,Ahmedabad,Freelancer,79000,180000,Completed,High
+C0040,Shruti Gupta,Chennai,Government Employee,42000,160000,Completed,Medium
+C0041,Amit Deshmukh,Pune,Software Engineer,89000,300000,Completed,Low
+C0042,Pallavi Kapoor,Ahmedabad,Accountant,70000,280000,Completed,Low
+C0043,Kiran Kulkarni,Mumbai,Doctor,197000,670000,Pending,Low
+C0044,Nisha Sharma,Nagpur,Accountant,52000,140000,Pending,Medium
+C0045,Rahul Patil,Bangalore,HR Executive,44000,160000,Completed,Medium
+C0046,Suresh Jain,Mumbai,Data Analyst,55000,140000,Completed,Medium
+C0047,Varun Iyer,Bangalore,Sales Manager,110000,440000,Completed,Medium
+C0048,Varun Pillai,Bangalore,Business Owner,210000,580000,Completed,High
+C0049,Sneha Gokhale,Indore,Software Engineer,154000,440000,Completed,Medium
+C0050,Pranav Bose,Bangalore,Sales Manager,76000,260000,Completed,High
+C0051,Siddharth Bhat,Bangalore,Accountant,54000,140000,Completed,High
+C0052,Siddharth Joshi,Jaipur,Accountant,76000,220000,Completed,Low
+C0053,Varun Bhat,Ahmedabad,Data Analyst,104000,280000,Completed,Low
+C0054,Sneha Gupta,Hyderabad,Sales Manager,92000,190000,Completed,Low
+C0055,Swati Kulkarni,Nagpur,Doctor,270000,860000,Completed,Low
+C0056,Suresh Sharma,Mumbai,Business Owner,96000,300000,Completed,Medium
+C0057,Swati Singh,Kolkata,Sales Manager,74000,200000,Completed,Low
+C0058,Amit Nair,Mumbai,Bank Officer,71000,190000,Completed,Low
+C0059,Sneha Joshi,Delhi,Trader,144000,300000,Completed,Low
+C0060,Aarav Singh,Indore,Business Owner,148000,390000,Completed,Medium
+C0061,Suresh Saxena,Indore,HR Executive,67000,230000,Completed,Low
+C0062,Meera Malhotra,Chennai,Government Employee,48000,140000,Completed,Low
+C0063,Rohan Saxena,Hyderabad,HR Executive,76000,180000,Completed,Medium
+C0064,Nisha Joshi,Nagpur,Bank Officer,51000,120000,Completed,Low
+C0065,Karan Deshmukh,Hyderabad,Government Employee,74000,220000,Completed,Medium
+C0066,Harsh Pillai,Pune,Doctor,224000,660000,Completed,Medium
+C0067,Aarav Iyer,Mumbai,Doctor,283000,830000,Completed,Low
+C0068,Aditi Rao,Pune,Teacher,39000,120000,Completed,Low
+C0069,Pranav Naidu,Mumbai,Student,14000,40000,Completed,High
+C0070,Abhishek Thakur,Bangalore,Accountant,62000,170000,Completed,Medium
+C0071,Shruti Singh,Delhi,Trader,243000,650000,Completed,Medium
+C0072,Siddharth Naidu,Kolkata,Business Owner,231000,750000,Completed,High
+C0073,Anjali Pillai,Chennai,Software Engineer,62000,130000,Completed,Low
+C0074,Rahul Saxena,Jaipur,Business Owner,87000,300000,Completed,High
+C0075,Yash Pawar,Nagpur,HR Executive,45000,160000,Completed,Low
+C0076,Arjun Verma,Mumbai,Government Employee,54000,150000,Completed,Low
+C0077,Ishita Saxena,Indore,Trader,90000,190000,Completed,Low
+C0078,Vivaan Patil,Jaipur,Sales Manager,117000,400000,Completed,Medium
+C0079,Suresh Joshi,Bangalore,Software Engineer,92000,300000,Completed,Medium
+C0080,Aditi Das,Pune,Accountant,53000,190000,Completed,Medium
+C0081,Abhishek Deshmukh,Mumbai,Government Employee,43000,100000,Completed,Low
+C0082,Aditi Chatterjee,Delhi,Consultant,117000,370000,Completed,Medium
+C0083,Vikas Das,Bangalore,Data Analyst,80000,220000,Completed,Low
+C0084,Aditi Thakur,Pune,Government Employee,58000,120000,Completed,Low
+C0085,Amit Rao,Mumbai,Business Owner,100000,330000,Completed,High
+C0086,Gaurav Kapoor,Indore,Government Employee,76000,230000,Completed,Medium
+C0087,Suresh Kulkarni,Nagpur,Government Employee,88000,320000,Completed,Medium
+C0088,Siddharth Chatterjee,Bangalore,Bank Officer,53000,140000,Completed,Low
+C0089,Meera Rao,Jaipur,Government Employee,47000,130000,Completed,Medium
+C0090,Suresh Iyer,Hyderabad,Consultant,171000,430000,Completed,High
+C0091,Siddharth Malhotra,Delhi,Doctor,214000,640000,Completed,Low
+C0092,Sakshi Malhotra,Pune,Consultant,85000,250000,Completed,High
+C0093,Divya Verma,Mumbai,Student,9000,25000,Completed,Low
+C0094,Sakshi Bose,Chennai,Bank Officer,94000,370000,Completed,Medium
+C0095,Siddharth Das,Jaipur,Software Engineer,147000,540000,Pending,Low
+C0096,Manoj Verma,Mumbai,Business Owner,193000,710000,Completed,Medium
+C0097,Arjun Chatterjee,Mumbai,Government Employee,44000,130000,Completed,Medium
+C0098,Anjali Rao,Delhi,Bank Officer,90000,250000,Completed,Low
+C0099,Neha Pawar,Delhi,Business Owner,163000,560000,Completed,High
+C0100,Siddharth Bose,Mumbai,Bank Officer,58000,230000,Completed,Low
+C0101,Yash Malhotra,Kolkata,Accountant,70000,250000,Completed,Low
+C0102,Neha Bhat,Delhi,Sales Manager,107000,230000,Completed,Medium
+C0103,Meera Kapoor,Kolkata,HR Executive,36000,130000,Completed,Low
+C0104,Yash Deshmukh,Bangalore,Trader,165000,480000,Completed,Low
+C0105,Sunita Patil,Hyderabad,Software Engineer,102000,210000,Completed,Medium
+C0106,Sneha Kulkarni,Kolkata,Trader,244000,610000,Completed,Low
+C0107,Mohit Khan,Nagpur,Trader,120000,460000,Completed,High
+C0108,Kiran Kapoor,Hyderabad,Software Engineer,96000,290000,Pending,Medium
+C0109,Swati Kapoor,Bangalore,Software Engineer,139000,490000,Completed,Medium
+C0110,Aditya Jain,Chennai,Business Owner,279000,800000,Completed,Low
+C0111,Manoj Bhat,Delhi,Data Analyst,87000,180000,Completed,Low
+C0112,Karan Chatterjee,Delhi,Sales Manager,89000,290000,Completed,Low
+C0113,Tushar Pawar,Delhi,HR Executive,40000,100000,Completed,Low
+C0114,Kavya Khan,Bangalore,Consultant,111000,250000,Completed,Low
+C0115,Sunita Bose,Pune,Sales Manager,106000,360000,Completed,Medium
+C0116,Divya Pillai,Chennai,Accountant,37000,120000,Completed,Low
+C0117,Ishita Das,Lucknow,Data Analyst,106000,260000,Completed,Low
+C0118,Riya Gupta,Bangalore,HR Executive,78000,160000,Completed,Medium
+C0119,Riya Gokhale,Kolkata,Government Employee,70000,250000,Completed,Low
+C0120,Rohan Gupta,Chennai,Software Engineer,96000,330000,Completed,Low
+C0121,Pranav Kapoor,Lucknow,HR Executive,77000,170000,Completed,Low
+C0122,Riya Kapoor,Indore,Sales Manager,106000,380000,Completed,Medium
+C0123,Arjun Mehta,Hyderabad,Data Analyst,93000,260000,Completed,Low
+C0124,Kavya Agarwal,Bangalore,Sales Manager,60000,210000,Completed,Low
+C0125,Sahil Gokhale,Jaipur,Accountant,61000,230000,Completed,Low
+C0126,Aarav Khan,Mumbai,Sales Manager,107000,250000,Completed,Low
+C0127,Kavya Menon,Kolkata,Consultant,108000,320000,Completed,Medium
+C0128,Pooja Chatterjee,Jaipur,Doctor,165000,580000,Completed,Medium
+C0129,Sneha Rao,Nagpur,Doctor,212000,830000,Completed,Low
+C0130,Swati Das,Mumbai,Trader,213000,710000,Completed,Low
+C0131,Kavya Das,Chennai,Software Engineer,72000,240000,Completed,Medium
+C0132,Rajesh Malhotra,Bangalore,Government Employee,74000,290000,Completed,Medium
+C0133,Rohan Pillai,Mumbai,Data Analyst,82000,180000,Completed,Low
+C0134,Aditya Saxena,Ahmedabad,Business Owner,236000,760000,Completed,High
+C0135,Karan Kulkarni,Hyderabad,Business Owner,114000,390000,Completed,Low
+C0136,Pooja Gokhale,Pune,Trader,243000,670000,Completed,Medium
+C0137,Swati Reddy,Bangalore,HR Executive,42000,130000,Completed,Low
+C0138,Tanvi Naidu,Bangalore,Consultant,179000,520000,Completed,High
+C0139,Siddharth Kulkarni,Ahmedabad,Trader,62000,130000,Completed,Low
+C0140,Anita Joshi,Jaipur,Software Engineer,146000,400000,Completed,Low
+C0141,Divya Shah,Delhi,Bank Officer,57000,110000,Completed,Low
+C0142,Rohan Gokhale,Hyderabad,Software Engineer,105000,360000,Completed,Low
+C0143,Sahil Joshi,Delhi,Government Employee,83000,310000,Completed,Low
+C0144,Kavya Shah,Mumbai,Software Engineer,107000,250000,Completed,Low
+C0145,Rajesh Khan,Mumbai,Consultant,144000,540000,Completed,Low
+C0146,Varun Khan,Ahmedabad,Sales Manager,93000,230000,Completed,Medium
+C0147,Riya Bose,Ahmedabad,Freelancer,21000,40000,Completed,Low
+C0148,Pallavi Jain,Hyderabad,Doctor,273000,720000,Completed,Low
+C0149,Divya Gokhale,Delhi,Software Engineer,174000,500000,Completed,Low
+C0150,Sneha Sharma,Mumbai,Accountant,50000,180000,Completed,Low
+C0151,Mohit Das,Mumbai,Freelancer,71000,220000,Pending,Low
+C0152,Amit Bose,Nagpur,Government Employee,48000,100000,Completed,Medium
+C0153,Amit Naidu,Bangalore,Bank Officer,70000,170000,Completed,Low
+C0154,Vivaan Jain,Mumbai,Sales Manager,67000,230000,Completed,Low
+C0155,Kavya Thakur,Lucknow,Accountant,40000,120000,Completed,Low
+C0156,Siddharth Thakur,Lucknow,Bank Officer,75000,240000,Completed,Medium
+C0157,Vivaan Chatterjee,Hyderabad,Doctor,107000,240000,Completed,Low
+C0158,Yash Verma,Bangalore,HR Executive,80000,250000,Completed,Low
+C0159,Amit Gupta,Delhi,Consultant,164000,430000,Completed,Low
+C0160,Tanvi Gupta,Pune,Consultant,112000,230000,Completed,Medium
+C0161,Manoj Reddy,Delhi,Freelancer,56000,150000,Completed,Medium
+C0162,Tushar Agarwal,Delhi,Freelancer,23000,70000,Completed,Medium
+C0163,Pallavi Das,Lucknow,Software Engineer,140000,440000,Completed,Medium
+C0164,Siddharth Iyer,Mumbai,Teacher,55000,140000,Completed,Medium
+C0165,Aditya Reddy,Delhi,Data Analyst,98000,290000,Completed,Medium
+C0166,Riya Saxena,Mumbai,Business Owner,108000,290000,Completed,Low
+C0167,Meera Patil,Mumbai,Freelancer,29000,90000,Completed,Low
+C0168,Yash Menon,Mumbai,Bank Officer,76000,270000,Pending,Medium
+C0169,Manoj Thakur,Lucknow,Business Owner,143000,470000,Completed,Low
+C0170,Sahil Malhotra,Lucknow,Accountant,76000,220000,Completed,Low
+C0171,Mohit Kulkarni,Indore,Trader,168000,400000,Completed,High
+C0172,Pooja Malhotra,Bangalore,Doctor,241000,590000,Completed,Low
+C0173,Sneha Das,Indore,Software Engineer,151000,530000,Completed,Medium
+C0174,Priya Mehta,Lucknow,Freelancer,73000,190000,Completed,High
+C0175,Pooja Khan,Bangalore,Consultant,135000,460000,Completed,Low
+C0176,Vivaan Das,Pune,Accountant,58000,130000,Completed,Medium
+C0177,Rahul Thakur,Chennai,Software Engineer,69000,160000,Completed,Low
+C0178,Yash Pillai,Delhi,Consultant,191000,700000,Completed,Low
+C0179,Anjali Jain,Ahmedabad,Accountant,75000,250000,Completed,Low
+C0180,Karan Joshi,Chennai,Doctor,114000,260000,Pending,Medium
+C0181,Aditi Khan,Bangalore,Teacher,37000,140000,Completed,Low
+C0182,Pranav Kulkarni,Kolkata,Accountant,75000,280000,Completed,Low
+C0183,Ishita Joshi,Hyderabad,Business Owner,209000,650000,Completed,Low
+C0184,Vivaan Kulkarni,Mumbai,Software Engineer,98000,270000,Completed,Medium
+C0185,Arjun Jain,Hyderabad,Software Engineer,102000,250000,Completed,Medium
+C0186,Sneha Naidu,Mumbai,Sales Manager,97000,260000,Completed,Medium
+C0187,Vikas Joshi,Bangalore,Accountant,64000,220000,Completed,Low
+C0188,Aditya Pawar,Delhi,Government Employee,43000,100000,Completed,Medium
+C0189,Sunita Verma,Mumbai,Sales Manager,81000,280000,Completed,Medium
+C0190,Amit Malhotra,Delhi,Government Employee,81000,320000,Completed,Low
+C0191,Anita Chatterjee,Mumbai,Government Employee,81000,280000,Completed,Low
+C0192,Rajesh Gokhale,Kolkata,Consultant,164000,350000,Pending,Low
+C0193,Yash Gupta,Nagpur,Freelancer,69000,170000,Completed,High
+C0194,Sakshi Jain,Delhi,Bank Officer,78000,170000,Completed,Low
+C0195,Suresh Nair,Hyderabad,Consultant,180000,570000,Completed,Low
+C0196,Aditya Agarwal,Nagpur,Business Owner,158000,400000,Completed,Medium
+C0197,Riya Agarwal,Bangalore,Government Employee,39000,100000,Completed,Medium
+C0198,Akash Gupta,Chennai,Software Engineer,71000,150000,Completed,Low
+C0199,Vikas Saxena,Kolkata,HR Executive,62000,200000,Completed,Low
+C0200,Rahul Sharma,Pune,Government Employee,36000,120000,Completed,High
+C0201,Vivaan Rao,Indore,Sales Manager,109000,340000,Completed,Low
+C0202,Deepak Patil,Mumbai,HR Executive,44000,100000,Completed,Low
+C0203,Nisha Khan,Mumbai,Data Analyst,98000,330000,Completed,Medium
+C0204,Deepak Verma,Indore,Business Owner,158000,610000,Completed,Low
+C0205,Vivaan Reddy,Pune,HR Executive,40000,150000,Completed,Low
+C0206,Nikhil Thakur,Bangalore,Sales Manager,76000,300000,Completed,Medium
+C0207,Nikhil Sharma,Lucknow,HR Executive,35000,130000,Completed,Low
+C0208,Kiran Malhotra,Nagpur,Sales Manager,64000,220000,Completed,Medium
+C0209,Amit Singh,Nagpur,Bank Officer,48000,110000,Pending,Medium
+C0210,Amit Chatterjee,Mumbai,Freelancer,79000,320000,Completed,Low
+C0211,Anita Naidu,Bangalore,Doctor,208000,510000,Completed,Low
+C0212,Deepak Pawar,Jaipur,Accountant,57000,160000,Completed,Low
+C0213,Arjun Nair,Hyderabad,Consultant,87000,340000,Pending,Medium
+C0214,Akash Patil,Kolkata,Business Owner,93000,370000,Completed,High
+C0215,Varun Kulkarni,Jaipur,Sales Manager,92000,240000,Completed,Low
+C0216,Manoj Deshmukh,Chennai,Accountant,47000,180000,Completed,Low
+C0217,Pooja Saxena,Bangalore,Bank Officer,56000,130000,Completed,Low
+C0218,Deepak Rao,Kolkata,Software Engineer,80000,200000,Completed,Medium
+C0219,Arjun Patil,Lucknow,Consultant,171000,360000,Completed,Medium
+C0220,Abhishek Sharma,Hyderabad,Software Engineer,173000,580000,Completed,Low
+C0221,Neha Singh,Bangalore,Data Analyst,69000,150000,Completed,Low
+C0222,Aditya Patil,Chennai,Data Analyst,69000,210000,Pending,Medium
+C0223,Pooja Singh,Delhi,Teacher,35000,100000,Completed,Medium
+C0224,Ishita Menon,Bangalore,Bank Officer,50000,130000,Completed,Low
+C0225,Akash Malhotra,Bangalore,Sales Manager,72000,250000,Pending,Medium
+C0226,Mohit Joshi,Jaipur,Trader,216000,710000,Completed,Low
+C0227,Karan Verma,Kolkata,Sales Manager,56000,150000,Completed,Low
+C0228,Manoj Pawar,Jaipur,Business Owner,260000,630000,Completed,High
+C0229,Rahul Kapoor,Mumbai,Business Owner,92000,340000,Completed,Low
+C0230,Tanvi Iyer,Delhi,Sales Manager,88000,290000,Completed,Medium
+C0231,Sunita Sharma,Nagpur,Doctor,292000,1160000,Completed,Low
+C0232,Riya Verma,Pune,Sales Manager,74000,180000,Completed,Low
+C0233,Sakshi Menon,Lucknow,Trader,226000,890000,Completed,High
+C0234,Mohit Jain,Bangalore,Teacher,52000,200000,Completed,Low
+C0235,Vivaan Khan,Delhi,Data Analyst,87000,330000,Pending,Medium
+C0236,Swati Malhotra,Chennai,Sales Manager,75000,210000,Completed,Low
+C0237,Anjali Verma,Delhi,Accountant,37000,130000,Completed,Medium
+C0238,Vivaan Pillai,Bangalore,Government Employee,68000,200000,Completed,Low
+C0239,Siddharth Jain,Hyderabad,Bank Officer,51000,190000,Completed,Low
+C0240,Tushar Deshmukh,Kolkata,Student,23000,60000,Completed,Medium
+C0241,Rohan Mehta,Pune,Accountant,74000,260000,Completed,Low
+C0242,Rajesh Patil,Pune,Bank Officer,67000,160000,Pending,Low
+C0243,Vikas Nair,Hyderabad,Business Owner,232000,600000,Completed,High
+C0244,Deepak Reddy,Lucknow,Software Engineer,147000,420000,Completed,Low
+C0245,Anjali Iyer,Indore,Teacher,37000,90000,Completed,Low
+C0246,Priya Verma,Hyderabad,Sales Manager,61000,160000,Completed,Low
+C0247,Pooja Agarwal,Pune,Accountant,51000,170000,Completed,Low
+C0248,Mohit Chatterjee,Mumbai,Business Owner,191000,650000,Completed,High
+C0249,Gaurav Deshmukh,Ahmedabad,Government Employee,73000,270000,Pending,Medium
+C0250,Akash Sharma,Kolkata,Business Owner,231000,880000,Pending,Low
+C0251,Kavya Kapoor,Mumbai,Doctor,114000,290000,Completed,Low
+C0252,Aditya Rao,Mumbai,Teacher,57000,200000,Completed,Low
+C0253,Vikas Thakur,Mumbai,Sales Manager,64000,150000,Completed,Low
+C0254,Pallavi Khan,Hyderabad,Software Engineer,88000,300000,Completed,High
+C0255,Kiran Bose,Pune,HR Executive,39000,80000,Completed,Low
+C0256,Aditya Kulkarni,Mumbai,Student,16000,30000,Completed,Low
+C0257,Tushar Jain,Lucknow,Freelancer,75000,280000,Completed,High
+C0258,Mohit Pawar,Mumbai,Government Employee,71000,240000,Completed,Low
+C0259,Vivaan Gokhale,Delhi,Student,16000,40000,Completed,Low
+C0260,Varun Agarwal,Ahmedabad,Bank Officer,87000,300000,Pending,Medium
+C0261,Kiran Gupta,Chennai,Data Analyst,107000,280000,Completed,Medium
+C0262,Rahul Menon,Jaipur,Trader,167000,520000,Completed,High
+C0263,Suresh Bose,Nagpur,Teacher,53000,190000,Completed,Low
+C0264,Pooja Bose,Indore,Software Engineer,178000,420000,Completed,Low
+C0265,Sunita Reddy,Pune,Software Engineer,64000,170000,Completed,Low
+C0266,Pallavi Pillai,Pune,Accountant,59000,160000,Completed,Low
+C0267,Sakshi Singh,Mumbai,Software Engineer,143000,480000,Pending,Low
+C0268,Kiran Khan,Hyderabad,Freelancer,53000,130000,Completed,High
+C0269,Arjun Reddy,Bangalore,HR Executive,49000,160000,Completed,Low
+C0270,Pranav Rao,Mumbai,HR Executive,47000,160000,Pending,Low
+C0271,Rahul Rao,Chennai,Data Analyst,103000,250000,Completed,Low
+C0272,Rohan Menon,Mumbai,Software Engineer,166000,450000,Completed,Low
+C0273,Siddharth Saxena,Chennai,Teacher,30000,60000,Completed,Low
+C0274,Manoj Chatterjee,Indore,Doctor,286000,880000,Completed,Medium
+C0275,Gaurav Agarwal,Hyderabad,Government Employee,73000,220000,Completed,Low
+C0276,Ishita Reddy,Chennai,Data Analyst,75000,250000,Completed,Low
+C0277,Nisha Naidu,Mumbai,Trader,136000,420000,Completed,Low
+C0278,Yash Singh,Bangalore,Accountant,46000,170000,Completed,Low
+C0279,Pranav Patil,Mumbai,Software Engineer,146000,540000,Completed,Medium
+C0280,Vikas Khan,Delhi,HR Executive,55000,120000,Completed,Medium
+C0281,Sunita Pillai,Mumbai,Bank Officer,77000,240000,Completed,Low
+C0282,Aditi Jain,Hyderabad,Data Analyst,90000,300000,Completed,Low
+C0283,Tanvi Thakur,Ahmedabad,Student,25000,70000,Completed,Low
+C0284,Yash Gokhale,Kolkata,Trader,190000,480000,Pending,Medium
+C0285,Suresh Singh,Indore,HR Executive,39000,90000,Completed,Low
+C0286,Tanvi Kulkarni,Nagpur,Government Employee,47000,160000,Completed,Low
+C0287,Vivaan Shah,Kolkata,Doctor,247000,500000,Completed,Low
+C0288,Rajesh Kulkarni,Ahmedabad,Student,8000,25000,Completed,Medium
+C0289,Vikas Pawar,Pune,Trader,146000,580000,Pending,Medium
+C0290,Rohan Das,Mumbai,Freelancer,38000,130000,Completed,Medium
+C0291,Priya Jain,Ahmedabad,Freelancer,31000,70000,Completed,Low
+C0292,Suresh Chatterjee,Chennai,Software Engineer,65000,240000,Completed,Low
+C0293,Shruti Joshi,Lucknow,HR Executive,36000,120000,Completed,Medium
+C0294,Sakshi Deshmukh,Delhi,Sales Manager,62000,220000,Completed,Medium
+C0295,Vivaan Malhotra,Lucknow,Software Engineer,173000,440000,Completed,Low
+C0296,Rohan Kapoor,Delhi,Sales Manager,73000,280000,Pending,High
+C0297,Deepak Gupta,Mumbai,Teacher,58000,190000,Completed,High
+C0298,Meera Saxena,Chennai,Software Engineer,72000,180000,Completed,Medium
+C0299,Kavya Malhotra,Bangalore,Consultant,152000,410000,Completed,Low
+C0300,Tushar Bose,Pune,Sales Manager,87000,200000,Completed,Low

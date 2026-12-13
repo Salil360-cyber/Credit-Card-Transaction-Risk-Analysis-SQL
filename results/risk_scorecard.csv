@@ -1,0 +1,301 @@
+customer_id,customer_name,city,occupation,monthly_income,kyc_status,customer_risk_level,transactions,total_spend,avg_monthly_spend,spend_to_income,flagged_count,flagged_share,intl_spend_share,risky_category_share,rapid_repeat_count,pts_income,pts_flagged,pts_international,pts_risky_category,pts_rapid,pts_kyc,risk_score,risk_tier,review_recommendation,risk_reasons
+C0213,Arjun Nair,Hyderabad,Consultant,87000,Pending,Medium,36,787505.43,132429,1.52,4,0.111,0.000,0.637,16,25,25,0,15,15,10,90,High,Immediate review,spend is 1.52x monthly income; 4 flagged transactions; 64% in crypto/cash/gaming; 16 rapid repeat transactions; KYC pending
+C0259,Vivaan Gokhale,Delhi,Student,16000,Completed,Low,45,125540.78,21111,1.32,3,0.067,0.520,0.517,22,25,25,10,15,15,0,90,High,Immediate review,spend is 1.32x monthly income; 3 flagged transactions; 52% of spend abroad; 52% in crypto/cash/gaming; 22 rapid repeat transactions
+C0095,Siddharth Das,Jaipur,Software Engineer,147000,Pending,Low,41,1037811.81,174522,1.19,5,0.122,0.245,0.358,14,25,25,4,7,15,10,86,High,Immediate review,spend is 1.19x monthly income; 5 flagged transactions; 25% of spend abroad; 36% in crypto/cash/gaming; 14 rapid repeat transactions; KYC pending
+C0180,Karan Joshi,Chennai,Doctor,114000,Pending,Medium,48,1565512.60,263261,2.31,10,0.208,0.617,0.202,21,25,25,10,0,15,10,85,High,Immediate review,spend is 2.31x monthly income; 10 flagged transactions; 62% of spend abroad; 21 rapid repeat transactions; KYC pending
+C0135,Karan Kulkarni,Hyderabad,Business Owner,114000,Completed,Low,40,1118299.70,188057,1.65,4,0.100,0.450,0.322,16,25,25,10,7,15,0,82,High,Immediate review,spend is 1.65x monthly income; 4 flagged transactions; 45% of spend abroad; 32% in crypto/cash/gaming; 16 rapid repeat transactions
+C0189,Sunita Verma,Mumbai,Sales Manager,81000,Completed,Medium,32,519820.28,87415,1.08,4,0.125,0.084,0.504,14,25,25,0,15,15,0,80,High,Immediate review,spend is 1.08x monthly income; 4 flagged transactions; 50% in crypto/cash/gaming; 14 rapid repeat transactions
+C0080,Aditi Das,Pune,Accountant,53000,Completed,Medium,41,257659.49,43329,0.82,6,0.146,0.327,0.553,20,12,25,10,15,15,0,77,High,Immediate review,spend is 0.82x monthly income; 6 flagged transactions; 33% of spend abroad; 55% in crypto/cash/gaming; 20 rapid repeat transactions
+C0009,Pallavi Deshmukh,Bangalore,Doctor,216000,Completed,Medium,50,1785504.40,300256,1.39,6,0.120,0.477,0.257,21,25,25,10,0,15,0,75,High,Immediate review,spend is 1.39x monthly income; 6 flagged transactions; 48% of spend abroad; 21 rapid repeat transactions
+C0032,Siddharth Deshmukh,Mumbai,Consultant,129000,Completed,Low,38,871850.35,146613,1.14,3,0.079,0.345,0.296,20,25,25,10,0,15,0,75,High,Immediate review,spend is 1.14x monthly income; 3 flagged transactions; 35% of spend abroad; 20 rapid repeat transactions
+C0159,Amit Gupta,Delhi,Consultant,164000,Completed,Low,26,1216407.80,204555,1.25,2,0.077,0.000,0.357,12,25,25,0,7,15,0,72,High,Immediate review,spend is 1.25x monthly income; 2 flagged transactions; 36% in crypto/cash/gaming; 12 rapid repeat transactions
+C0151,Mohit Das,Mumbai,Freelancer,71000,Pending,Low,14,387891.79,65229,0.92,3,0.214,0.476,0.599,0,12,25,10,15,0,10,72,High,Immediate review,spend is 0.92x monthly income; 3 flagged transactions; 48% of spend abroad; 60% in crypto/cash/gaming; KYC pending
+C0295,Vivaan Malhotra,Lucknow,Software Engineer,173000,Completed,Low,45,1281810.08,215553,1.25,2,0.044,0.468,0.449,20,25,12,10,7,15,0,69,High,Immediate review,spend is 1.25x monthly income; 2 flagged transactions; 47% of spend abroad; 45% in crypto/cash/gaming; 20 rapid repeat transactions
+C0044,Nisha Sharma,Nagpur,Accountant,52000,Pending,Medium,39,196716.06,33080,0.64,6,0.154,0.251,0.616,20,0,25,4,15,15,10,69,High,Immediate review,6 flagged transactions; 25% of spend abroad; 62% in crypto/cash/gaming; 20 rapid repeat transactions; KYC pending
+C0225,Akash Malhotra,Bangalore,Sales Manager,72000,Pending,Medium,35,420386.44,70693,0.98,3,0.086,0.274,0.211,16,12,25,4,0,15,10,66,High,Immediate review,spend is 0.98x monthly income; 3 flagged transactions; 27% of spend abroad; 16 rapid repeat transactions; KYC pending
+C0140,Anita Joshi,Jaipur,Software Engineer,146000,Completed,Low,34,882177.24,148350,1.02,1,0.029,0.437,0.541,14,25,0,10,15,15,0,65,High,Immediate review,spend is 1.02x monthly income; 44% of spend abroad; 54% in crypto/cash/gaming; 14 rapid repeat transactions
+C0071,Shruti Singh,Delhi,Trader,243000,Completed,Medium,26,592816.21,99690,0.41,3,0.115,0.504,0.640,11,0,25,10,15,15,0,65,High,Immediate review,3 flagged transactions; 50% of spend abroad; 64% in crypto/cash/gaming; 11 rapid repeat transactions
+C0230,Tanvi Iyer,Delhi,Sales Manager,88000,Completed,Medium,33,268898.46,45219,0.51,4,0.121,0.507,0.470,14,0,25,10,15,15,0,65,High,Immediate review,4 flagged transactions; 51% of spend abroad; 47% in crypto/cash/gaming; 14 rapid repeat transactions
+C0085,Amit Rao,Mumbai,Business Owner,100000,Completed,High,40,445853.75,74976,0.75,5,0.125,0.364,0.296,21,12,25,10,0,15,0,62,High,Immediate review,spend is 0.75x monthly income; 5 flagged transactions; 36% of spend abroad; 21 rapid repeat transactions
+C0165,Aditya Reddy,Delhi,Data Analyst,98000,Completed,Medium,35,279203.83,46952,0.48,4,0.114,0.177,0.509,15,0,25,4,15,15,0,59,High,Immediate review,4 flagged transactions; 18% of spend abroad; 51% in crypto/cash/gaming; 15 rapid repeat transactions
+C0073,Anjali Pillai,Chennai,Software Engineer,62000,Completed,Low,36,186871.65,31425,0.51,2,0.056,0.180,0.534,16,0,25,4,15,15,0,59,High,Immediate review,2 flagged transactions; 18% of spend abroad; 53% in crypto/cash/gaming; 16 rapid repeat transactions
+C0075,Yash Pawar,Nagpur,HR Executive,45000,Completed,Low,24,72868.66,12254,0.27,2,0.083,0.254,0.550,9,0,25,4,15,15,0,59,High,Immediate review,2 flagged transactions; 25% of spend abroad; 55% in crypto/cash/gaming; 9 rapid repeat transactions
+C0222,Aditya Patil,Chennai,Data Analyst,69000,Pending,Medium,24,71288.58,11988,0.17,2,0.083,0.046,0.405,0,0,25,0,7,0,10,42,Medium,Manual review suggested,2 flagged transactions; 41% in crypto/cash/gaming; KYC pending
+C0110,Aditya Jain,Chennai,Business Owner,279000,Completed,Low,38,807798.18,135842,0.49,1,0.026,0.414,0.739,11,0,0,10,15,15,0,40,Medium,Manual review suggested,41% of spend abroad; 74% in crypto/cash/gaming; 11 rapid repeat transactions
+C0185,Arjun Jain,Hyderabad,Software Engineer,102000,Completed,Medium,37,238655.52,40133,0.39,3,0.081,0.000,0.253,7,0,25,0,0,15,0,40,Medium,Manual review suggested,3 flagged transactions; 7 rapid repeat transactions
+C0057,Swati Singh,Kolkata,Sales Manager,74000,Completed,Low,25,84768.93,14255,0.19,2,0.080,0.474,0.000,0,0,25,10,0,0,0,35,Medium,Manual review suggested,2 flagged transactions; 47% of spend abroad
+C0274,Manoj Chatterjee,Indore,Doctor,286000,Completed,Medium,12,124863.57,20997,0.07,1,0.083,0.057,0.304,0,0,25,0,7,0,0,32,Medium,Manual review suggested,1 flagged transactions; 30% in crypto/cash/gaming
+C0262,Rahul Menon,Jaipur,Trader,167000,Completed,High,19,122148.61,20541,0.12,4,0.211,0.070,0.358,0,0,25,0,7,0,0,32,Medium,Manual review suggested,4 flagged transactions; 36% in crypto/cash/gaming
+C0118,Riya Gupta,Bangalore,HR Executive,78000,Completed,Medium,15,110778.75,18629,0.24,1,0.067,0.000,0.317,0,0,25,0,7,0,0,32,Medium,Manual review suggested,1 flagged transactions; 32% in crypto/cash/gaming
+C0105,Sunita Patil,Hyderabad,Software Engineer,102000,Completed,Medium,17,75959.75,12774,0.13,1,0.059,0.000,0.300,0,0,25,0,7,0,0,32,Medium,Manual review suggested,1 flagged transactions; 30% in crypto/cash/gaming
+C0226,Mohit Joshi,Jaipur,Trader,216000,Completed,Low,19,185817.16,31248,0.14,1,0.053,0.230,0.076,0,0,25,4,0,0,0,29,Medium,Manual review suggested,1 flagged transactions; 23% of spend abroad
+C0174,Priya Mehta,Lucknow,Freelancer,73000,Completed,High,20,290326.66,48822,0.67,1,0.050,0.000,0.187,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0169,Manoj Thakur,Lucknow,Business Owner,143000,Completed,Low,22,224607.01,37771,0.26,2,0.091,0.000,0.109,0,0,25,0,0,0,0,25,Medium,Manual review suggested,2 flagged transactions
+C0066,Harsh Pillai,Pune,Doctor,224000,Completed,Medium,15,216647.33,36432,0.16,1,0.067,0.008,0.000,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0029,Gaurav Iyer,Mumbai,Software Engineer,152000,Completed,Low,19,178791.03,30066,0.20,1,0.053,0.000,0.064,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0049,Sneha Gokhale,Indore,Software Engineer,154000,Completed,Medium,16,111866.89,18812,0.12,1,0.063,0.000,0.158,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0074,Rahul Saxena,Jaipur,Business Owner,87000,Completed,High,18,69702.73,11721,0.13,1,0.056,0.000,0.168,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0157,Vivaan Chatterjee,Hyderabad,Doctor,107000,Completed,Low,13,51420.68,8647,0.08,1,0.077,0.000,0.166,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0144,Kavya Shah,Mumbai,Software Engineer,107000,Completed,Low,15,48340.21,8129,0.08,1,0.067,0.039,0.077,1,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0191,Anita Chatterjee,Mumbai,Government Employee,81000,Completed,Low,13,38845.22,6532,0.08,1,0.077,0.034,0.130,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0062,Meera Malhotra,Chennai,Government Employee,48000,Completed,Low,15,36484.88,6135,0.13,1,0.067,0.075,0.084,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0046,Suresh Jain,Mumbai,Data Analyst,55000,Completed,Medium,15,35337.29,5942,0.11,1,0.067,0.000,0.000,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0008,Manoj Shah,Lucknow,Teacher,33000,Completed,Low,17,35033.08,5891,0.18,1,0.059,0.000,0.279,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0051,Siddharth Bhat,Bangalore,Accountant,54000,Completed,High,15,27296.20,4590,0.09,2,0.133,0.035,0.000,0,0,25,0,0,0,0,25,Medium,Manual review suggested,2 flagged transactions
+C0188,Aditya Pawar,Delhi,Government Employee,43000,Completed,Medium,19,27228.88,4579,0.11,1,0.053,0.123,0.000,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0069,Pranav Naidu,Mumbai,Student,14000,Completed,High,15,9742.33,1638,0.12,1,0.067,0.000,0.026,0,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0288,Rajesh Kulkarni,Ahmedabad,Student,8000,Completed,Medium,15,5796.33,975,0.12,1,0.067,0.000,0.091,1,0,25,0,0,0,0,25,Medium,Manual review suggested,1 flagged transactions
+C0300,Tushar Bose,Pune,Sales Manager,87000,Completed,Low,23,133408.55,22434,0.26,0,0.000,0.025,0.337,8,0,0,0,7,15,0,22,Low,No action,34% in crypto/cash/gaming; 8 rapid repeat transactions
+C0250,Akash Sharma,Kolkata,Business Owner,231000,Pending,Low,20,226445.66,38080,0.16,0,0.000,0.000,0.319,0,0,0,0,7,0,10,17,Low,No action,32% in crypto/cash/gaming; KYC pending
+C0296,Rohan Kapoor,Delhi,Sales Manager,73000,Pending,High,14,41326.27,6950,0.10,0,0.000,0.000,0.343,0,0,0,0,7,0,10,17,Low,No action,34% in crypto/cash/gaming; KYC pending
+C0270,Pranav Rao,Mumbai,HR Executive,47000,Pending,Low,13,34426.61,5789,0.12,0,0.000,0.095,0.358,0,0,0,0,7,0,10,17,Low,No action,36% in crypto/cash/gaming; KYC pending
+C0172,Pooja Malhotra,Bangalore,Doctor,241000,Completed,Low,16,152271.90,25606,0.11,0,0.000,0.000,0.459,0,0,0,0,15,0,0,15,Low,No action,46% in crypto/cash/gaming
+C0122,Riya Kapoor,Indore,Sales Manager,106000,Completed,Medium,13,65017.15,10933,0.10,0,0.000,0.000,0.524,0,0,0,0,15,0,0,15,Low,No action,52% in crypto/cash/gaming
+C0108,Kiran Kapoor,Hyderabad,Software Engineer,96000,Pending,Medium,14,54876.06,9228,0.10,0,0.000,0.186,0.248,0,0,0,4,0,0,10,14,Low,No action,19% of spend abroad; KYC pending
+C0267,Sakshi Singh,Mumbai,Software Engineer,143000,Pending,Low,22,169803.26,28555,0.20,0,0.000,0.000,0.026,1,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0043,Kiran Kulkarni,Mumbai,Doctor,197000,Pending,Low,13,123991.96,20851,0.11,0,0.000,0.000,0.000,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0284,Yash Gokhale,Kolkata,Trader,190000,Pending,Medium,15,121405.05,20416,0.11,0,0.000,0.000,0.074,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0192,Rajesh Gokhale,Kolkata,Consultant,164000,Pending,Low,14,95984.57,16141,0.10,0,0.000,0.000,0.143,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0158,Yash Verma,Bangalore,HR Executive,80000,Completed,Low,21,86111.32,14481,0.18,0,0.000,0.452,0.046,0,0,0,10,0,0,0,10,Low,No action,45% of spend abroad
+C0289,Vikas Pawar,Pune,Trader,146000,Pending,Medium,18,85741.74,14419,0.10,0,0.000,0.000,0.091,1,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0235,Vivaan Khan,Delhi,Data Analyst,87000,Pending,Medium,20,82118.57,13809,0.16,0,0.000,0.000,0.199,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0209,Amit Singh,Nagpur,Bank Officer,48000,Pending,Medium,21,66806.98,11234,0.23,0,0.000,0.000,0.243,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0263,Suresh Bose,Nagpur,Teacher,53000,Completed,Low,23,64076.59,10775,0.20,0,0.000,0.318,0.000,0,0,0,10,0,0,0,10,Low,No action,32% of spend abroad
+C0260,Varun Agarwal,Ahmedabad,Bank Officer,87000,Pending,Medium,18,63410.78,10663,0.12,0,0.000,0.000,0.000,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0242,Rajesh Patil,Pune,Bank Officer,67000,Pending,Low,21,58713.01,9873,0.15,0,0.000,0.139,0.162,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0249,Gaurav Deshmukh,Ahmedabad,Government Employee,73000,Pending,Medium,15,49814.63,8377,0.11,0,0.000,0.000,0.066,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0036,Sakshi Rao,Chennai,Government Employee,40000,Pending,Low,16,32676.92,5495,0.14,0,0.000,0.000,0.069,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0168,Yash Menon,Mumbai,Bank Officer,76000,Pending,Medium,17,32102.37,5398,0.07,0,0.000,0.084,0.160,0,0,0,0,0,0,10,10,Low,No action,KYC pending
+C0129,Sneha Rao,Nagpur,Doctor,212000,Completed,Low,13,169835.22,28560,0.13,0,0.000,0.000,0.358,0,0,0,0,7,0,0,7,Low,No action,36% in crypto/cash/gaming
+C0016,Vivaan Mehta,Pune,Software Engineer,111000,Completed,Medium,17,82940.13,13947,0.13,0,0.000,0.000,0.329,0,0,0,0,7,0,0,7,Low,No action,33% in crypto/cash/gaming
+C0083,Vikas Das,Bangalore,Data Analyst,80000,Completed,Low,19,82069.69,13801,0.17,0,0.000,0.096,0.319,0,0,0,0,7,0,0,7,Low,No action,32% in crypto/cash/gaming
+C0132,Rajesh Malhotra,Bangalore,Government Employee,74000,Completed,Medium,21,67697.01,11384,0.15,0,0.000,0.000,0.429,0,0,0,0,7,0,0,7,Low,No action,43% in crypto/cash/gaming
+C0210,Amit Chatterjee,Mumbai,Freelancer,79000,Completed,Low,11,51006.57,8577,0.11,0,0.000,0.000,0.315,0,0,0,0,7,0,0,7,Low,No action,32% in crypto/cash/gaming
+C0125,Sahil Gokhale,Jaipur,Accountant,61000,Completed,Low,19,49709.81,8359,0.14,0,0.000,0.000,0.339,1,0,0,0,7,0,0,7,Low,No action,34% in crypto/cash/gaming
+C0098,Anjali Rao,Delhi,Bank Officer,90000,Completed,Low,11,34545.84,5809,0.06,0,0.000,0.000,0.333,0,0,0,0,7,0,0,7,Low,No action,33% in crypto/cash/gaming
+C0293,Shruti Joshi,Lucknow,HR Executive,36000,Completed,Medium,19,34094.95,5734,0.16,0,0.000,0.000,0.327,0,0,0,0,7,0,0,7,Low,No action,33% in crypto/cash/gaming
+C0290,Rohan Das,Mumbai,Freelancer,38000,Completed,Medium,13,31168.21,5241,0.14,0,0.000,0.000,0.323,0,0,0,0,7,0,0,7,Low,No action,32% in crypto/cash/gaming
+C0063,Rohan Saxena,Hyderabad,HR Executive,76000,Completed,Medium,13,30323.58,5099,0.07,0,0.000,0.000,0.361,0,0,0,0,7,0,0,7,Low,No action,36% in crypto/cash/gaming
+C0194,Sakshi Jain,Delhi,Bank Officer,78000,Completed,Low,9,28116.62,4728,0.06,0,0.000,0.000,0.377,0,0,0,0,7,0,0,7,Low,No action,38% in crypto/cash/gaming
+C0283,Tanvi Thakur,Ahmedabad,Student,25000,Completed,Low,21,19834.49,3335,0.13,0,0.000,0.010,0.322,0,0,0,0,7,0,0,7,Low,No action,32% in crypto/cash/gaming
+C0148,Pallavi Jain,Hyderabad,Doctor,273000,Completed,Low,17,429658.05,72253,0.26,0,0.000,0.171,0.077,0,0,0,4,0,0,0,4,Low,No action,17% of spend abroad
+C0134,Aditya Saxena,Ahmedabad,Business Owner,236000,Completed,High,18,204782.33,34437,0.15,0,0.000,0.223,0.026,0,0,0,4,0,0,0,4,Low,No action,22% of spend abroad
+C0090,Suresh Iyer,Hyderabad,Consultant,171000,Completed,High,16,179612.53,30204,0.18,0,0.000,0.265,0.030,0,0,0,4,0,0,0,4,Low,No action,27% of spend abroad
+C0033,Kiran Patil,Nagpur,Trader,130000,Completed,Low,14,100212.60,16852,0.13,0,0.000,0.189,0.026,0,0,0,4,0,0,0,4,Low,No action,19% of spend abroad
+C0014,Nikhil Khan,Pune,Trader,100000,Completed,Medium,22,92805.31,15606,0.16,0,0.000,0.278,0.026,0,0,0,4,0,0,0,4,Low,No action,28% of spend abroad
+C0206,Nikhil Thakur,Bangalore,Sales Manager,76000,Completed,Medium,16,69932.90,11760,0.15,0,0.000,0.203,0.177,0,0,0,4,0,0,0,4,Low,No action,20% of spend abroad
+C0137,Swati Reddy,Bangalore,HR Executive,42000,Completed,Low,20,65724.20,11052,0.26,0,0.000,0.209,0.017,0,0,0,4,0,0,0,4,Low,No action,21% of spend abroad
+C0124,Kavya Agarwal,Bangalore,Sales Manager,60000,Completed,Low,23,64066.71,10774,0.18,0,0.000,0.187,0.055,0,0,0,4,0,0,0,4,Low,No action,19% of spend abroad
+C0164,Siddharth Iyer,Mumbai,Teacher,55000,Completed,Medium,17,52040.63,8751,0.16,0,0.000,0.246,0.000,0,0,0,4,0,0,0,4,Low,No action,25% of spend abroad
+C0064,Nisha Joshi,Nagpur,Bank Officer,51000,Completed,Low,14,50421.64,8479,0.17,0,0.000,0.261,0.207,0,0,0,4,0,0,0,4,Low,No action,26% of spend abroad
+C0112,Karan Chatterjee,Delhi,Sales Manager,89000,Completed,Low,9,37875.54,6369,0.07,0,0.000,0.202,0.220,0,0,0,4,0,0,0,4,Low,No action,20% of spend abroad
+C0257,Tushar Jain,Lucknow,Freelancer,75000,Completed,High,15,37003.27,6223,0.08,0,0.000,0.185,0.289,0,0,0,4,0,0,0,4,Low,No action,19% of spend abroad
+C0010,Divya Kulkarni,Bangalore,Freelancer,47000,Completed,Medium,14,24116.12,4055,0.09,0,0.000,0.171,0.000,0,0,0,4,0,0,0,4,Low,No action,17% of spend abroad
+C0240,Tushar Deshmukh,Kolkata,Student,23000,Completed,Medium,20,22978.75,3864,0.17,0,0.000,0.268,0.028,1,0,0,4,0,0,0,4,Low,No action,27% of spend abroad
+C0106,Sneha Kulkarni,Kolkata,Trader,244000,Completed,Low,20,341670.88,57456,0.24,0,0.000,0.000,0.189,1,0,0,0,0,0,0,0,Low,No action,""
+C0072,Siddharth Naidu,Kolkata,Business Owner,231000,Completed,High,21,278371.35,46812,0.20,0,0.000,0.000,0.093,0,0,0,0,0,0,0,0,Low,No action,""
+C0243,Vikas Nair,Hyderabad,Business Owner,232000,Completed,High,18,273760.58,46036,0.20,0,0.000,0.000,0.016,0,0,0,0,0,0,0,0,Low,No action,""
+C0130,Swati Das,Mumbai,Trader,213000,Completed,Low,23,270420.48,45475,0.21,0,0.000,0.020,0.146,0,0,0,0,0,0,0,0,Low,No action,""
+C0004,Sneha Iyer,Nagpur,Business Owner,207000,Completed,Low,18,237833.68,39995,0.19,0,0.000,0.000,0.056,0,0,0,0,0,0,0,0,Low,No action,""
+C0067,Aarav Iyer,Mumbai,Doctor,283000,Completed,Low,25,229093.64,38525,0.14,0,0.000,0.017,0.020,0,0,0,0,0,0,0,0,Low,No action,""
+C0035,Pooja Jain,Pune,Consultant,193000,Completed,High,18,218745.28,36785,0.19,0,0.000,0.014,0.297,0,0,0,0,0,0,0,0,Low,No action,""
+C0096,Manoj Verma,Mumbai,Business Owner,193000,Completed,Medium,26,208719.50,35099,0.18,0,0.000,0.086,0.136,0,0,0,0,0,0,0,0,Low,No action,""
+C0233,Sakshi Menon,Lucknow,Trader,226000,Completed,High,17,205548.93,34566,0.15,0,0.000,0.020,0.092,0,0,0,0,0,0,0,0,Low,No action,""
+C0018,Tushar Sharma,Delhi,Business Owner,238000,Completed,Low,21,198188.70,33328,0.14,0,0.000,0.000,0.152,1,0,0,0,0,0,0,0,Low,No action,""
+C0037,Rahul Jain,Bangalore,Business Owner,280000,Completed,High,17,194204.69,32658,0.12,0,0.000,0.000,0.018,0,0,0,0,0,0,0,0,Low,No action,""
+C0048,Varun Pillai,Bangalore,Business Owner,210000,Completed,High,14,191530.60,32208,0.15,0,0.000,0.000,0.020,1,0,0,0,0,0,0,0,Low,No action,""
+C0228,Manoj Pawar,Jaipur,Business Owner,260000,Completed,High,23,188303.74,31666,0.12,0,0.000,0.113,0.072,0,0,0,0,0,0,0,0,Low,No action,""
+C0196,Aditya Agarwal,Nagpur,Business Owner,158000,Completed,Medium,20,183744.45,30899,0.20,0,0.000,0.043,0.020,0,0,0,0,0,0,0,0,Low,No action,""
+C0149,Divya Gokhale,Delhi,Software Engineer,174000,Completed,Low,22,183427.51,30846,0.18,0,0.000,0.000,0.088,0,0,0,0,0,0,0,0,Low,No action,""
+C0251,Kavya Kapoor,Mumbai,Doctor,114000,Completed,Low,23,175763.97,29557,0.26,0,0.000,0.000,0.075,0,0,0,0,0,0,0,0,Low,No action,""
+C0173,Sneha Das,Indore,Software Engineer,151000,Completed,Medium,18,172607.89,29026,0.19,0,0.000,0.000,0.034,0,0,0,0,0,0,0,0,Low,No action,""
+C0277,Nisha Naidu,Mumbai,Trader,136000,Completed,Low,24,167770.91,28213,0.21,0,0.000,0.072,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0152,Amit Bose,Nagpur,Government Employee,48000,Completed,Medium,19,167001.43,28083,0.59,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0211,Anita Naidu,Bangalore,Doctor,208000,Completed,Low,24,165128.67,27769,0.13,0,0.000,0.000,0.155,0,0,0,0,0,0,0,0,Low,No action,""
+C0136,Pooja Gokhale,Pune,Trader,243000,Completed,Medium,17,162712.35,27362,0.11,0,0.000,0.000,0.181,0,0,0,0,0,0,0,0,Low,No action,""
+C0261,Kiran Gupta,Chennai,Data Analyst,107000,Completed,Medium,20,150774.75,25355,0.24,0,0.000,0.000,0.048,0,0,0,0,0,0,0,0,Low,No action,""
+C0011,Abhishek Kapoor,Delhi,Software Engineer,142000,Completed,High,21,148257.56,24931,0.18,0,0.000,0.000,0.297,0,0,0,0,0,0,0,0,Low,No action,""
+C0183,Ishita Joshi,Hyderabad,Business Owner,209000,Completed,Low,15,137005.70,23039,0.11,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0047,Varun Iyer,Bangalore,Sales Manager,110000,Completed,Medium,26,136928.83,23026,0.21,0,0.000,0.100,0.110,1,0,0,0,0,0,0,0,Low,No action,""
+C0231,Sunita Sharma,Nagpur,Doctor,292000,Completed,Low,14,136061.27,22880,0.08,0,0.000,0.000,0.131,0,0,0,0,0,0,0,0,Low,No action,""
+C0091,Siddharth Malhotra,Delhi,Doctor,214000,Completed,Low,18,131483.71,22111,0.10,0,0.000,0.000,0.082,0,0,0,0,0,0,0,0,Low,No action,""
+C0104,Yash Deshmukh,Bangalore,Trader,165000,Completed,Low,20,130937.68,22019,0.13,0,0.000,0.000,0.040,1,0,0,0,0,0,0,0,Low,No action,""
+C0248,Mohit Chatterjee,Mumbai,Business Owner,191000,Completed,High,14,129580.43,21791,0.11,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0287,Vivaan Shah,Kolkata,Doctor,247000,Completed,Low,14,128723.89,21647,0.09,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0145,Rajesh Khan,Mumbai,Consultant,144000,Completed,Low,16,124672.87,20965,0.15,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0065,Karan Deshmukh,Hyderabad,Government Employee,74000,Completed,Medium,25,124127.23,20874,0.28,0,0.000,0.041,0.110,0,0,0,0,0,0,0,0,Low,No action,""
+C0272,Rohan Menon,Mumbai,Software Engineer,166000,Completed,Low,17,122849.16,20659,0.12,0,0.000,0.075,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0131,Kavya Das,Chennai,Software Engineer,72000,Completed,Medium,23,121597.87,20448,0.28,0,0.000,0.000,0.032,0,0,0,0,0,0,0,0,Low,No action,""
+C0111,Manoj Bhat,Delhi,Data Analyst,87000,Completed,Low,17,121209.04,20383,0.23,0,0.000,0.000,0.053,0,0,0,0,0,0,0,0,Low,No action,""
+C0203,Nisha Khan,Mumbai,Data Analyst,98000,Completed,Medium,23,120736.64,20303,0.21,0,0.000,0.000,0.025,0,0,0,0,0,0,0,0,Low,No action,""
+C0082,Aditi Chatterjee,Delhi,Consultant,117000,Completed,Medium,20,120527.09,20268,0.17,0,0.000,0.000,0.153,0,0,0,0,0,0,0,0,Low,No action,""
+C0060,Aarav Singh,Indore,Business Owner,148000,Completed,Medium,22,120426.06,20251,0.14,0,0.000,0.000,0.091,1,0,0,0,0,0,0,0,Low,No action,""
+C0279,Pranav Patil,Mumbai,Software Engineer,146000,Completed,Medium,21,118793.14,19977,0.14,0,0.000,0.014,0.032,0,0,0,0,0,0,0,0,Low,No action,""
+C0126,Aarav Khan,Mumbai,Sales Manager,107000,Completed,Low,24,117684.73,19790,0.18,0,0.000,0.000,0.209,0,0,0,0,0,0,0,0,Low,No action,""
+C0216,Manoj Deshmukh,Chennai,Accountant,47000,Completed,Low,21,116925.53,19663,0.42,1,0.048,0.127,0.136,0,0,0,0,0,0,0,0,Low,No action,""
+C0275,Gaurav Agarwal,Hyderabad,Government Employee,73000,Completed,Low,10,115216.64,19375,0.27,0,0.000,0.000,0.150,0,0,0,0,0,0,0,0,Low,No action,""
+C0099,Neha Pawar,Delhi,Business Owner,163000,Completed,High,16,109470.40,18409,0.11,0,0.000,0.000,0.067,0,0,0,0,0,0,0,0,Low,No action,""
+C0107,Mohit Khan,Nagpur,Trader,120000,Completed,High,22,107238.00,18033,0.15,0,0.000,0.000,0.064,0,0,0,0,0,0,0,0,Low,No action,""
+C0115,Sunita Bose,Pune,Sales Manager,106000,Completed,Medium,24,104630.81,17595,0.17,0,0.000,0.000,0.148,0,0,0,0,0,0,0,0,Low,No action,""
+C0204,Deepak Verma,Indore,Business Owner,158000,Completed,Low,15,103180.91,17351,0.11,0,0.000,0.000,0.229,0,0,0,0,0,0,0,0,Low,No action,""
+C0142,Rohan Gokhale,Hyderabad,Software Engineer,105000,Completed,Low,17,102658.50,17263,0.16,0,0.000,0.050,0.195,0,0,0,0,0,0,0,0,Low,No action,""
+C0030,Neha Agarwal,Bangalore,Consultant,156000,Completed,Medium,16,102569.37,17248,0.11,0,0.000,0.090,0.260,0,0,0,0,0,0,0,0,Low,No action,""
+C0244,Deepak Reddy,Lucknow,Software Engineer,147000,Completed,Low,17,102039.46,17159,0.12,0,0.000,0.000,0.135,0,0,0,0,0,0,0,0,Low,No action,""
+C0128,Pooja Chatterjee,Jaipur,Doctor,165000,Completed,Medium,18,100769.85,16946,0.10,0,0.000,0.000,0.092,0,0,0,0,0,0,0,0,Low,No action,""
+C0019,Anita Menon,Pune,Trader,164000,Completed,Medium,17,98126.98,16501,0.10,0,0.000,0.000,0.247,0,0,0,0,0,0,0,0,Low,No action,""
+C0059,Sneha Joshi,Delhi,Trader,144000,Completed,Low,17,97832.64,16452,0.11,0,0.000,0.000,0.017,0,0,0,0,0,0,0,0,Low,No action,""
+C0109,Swati Kapoor,Bangalore,Software Engineer,139000,Completed,Medium,18,94853.94,15951,0.11,0,0.000,0.000,0.017,0,0,0,0,0,0,0,0,Low,No action,""
+C0119,Riya Gokhale,Kolkata,Government Employee,70000,Completed,Low,22,94442.36,15882,0.23,0,0.000,0.000,0.038,0,0,0,0,0,0,0,0,Low,No action,""
+C0160,Tanvi Gupta,Pune,Consultant,112000,Completed,Medium,18,93980.59,15804,0.14,0,0.000,0.000,0.043,0,0,0,0,0,0,0,0,Low,No action,""
+C0053,Varun Bhat,Ahmedabad,Data Analyst,104000,Completed,Low,19,92214.05,15507,0.15,0,0.000,0.000,0.262,0,0,0,0,0,0,0,0,Low,No action,""
+C0052,Siddharth Joshi,Jaipur,Accountant,76000,Completed,Low,26,91844.69,15445,0.20,0,0.000,0.029,0.246,0,0,0,0,0,0,0,0,Low,No action,""
+C0170,Sahil Malhotra,Lucknow,Accountant,76000,Completed,Low,23,88256.17,14841,0.20,0,0.000,0.086,0.112,0,0,0,0,0,0,0,0,Low,No action,""
+C0201,Vivaan Rao,Indore,Sales Manager,109000,Completed,Low,14,86927.90,14618,0.13,0,0.000,0.000,0.228,0,0,0,0,0,0,0,0,Low,No action,""
+C0005,Pallavi Gupta,Pune,Business Owner,193000,Completed,Medium,10,86026.11,14466,0.07,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0102,Neha Bhat,Delhi,Sales Manager,107000,Completed,Medium,15,84459.50,14203,0.13,0,0.000,0.109,0.109,0,0,0,0,0,0,0,0,Low,No action,""
+C0281,Sunita Pillai,Mumbai,Bank Officer,77000,Completed,Low,21,84240.54,14166,0.18,0,0.000,0.031,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0087,Suresh Kulkarni,Nagpur,Government Employee,88000,Completed,Medium,28,84029.29,14131,0.16,0,0.000,0.040,0.125,0,0,0,0,0,0,0,0,Low,No action,""
+C0001,Tanvi Deshmukh,Mumbai,Bank Officer,74000,Completed,Low,27,83090.47,13973,0.19,0,0.000,0.000,0.031,1,0,0,0,0,0,0,0,Low,No action,""
+C0055,Swati Kulkarni,Nagpur,Doctor,270000,Completed,Low,14,82294.20,13839,0.05,0,0.000,0.000,0.103,0,0,0,0,0,0,0,0,Low,No action,""
+C0264,Pooja Bose,Indore,Software Engineer,178000,Completed,Low,14,82192.87,13822,0.08,0,0.000,0.000,0.085,0,0,0,0,0,0,0,0,Low,No action,""
+C0094,Sakshi Bose,Chennai,Bank Officer,94000,Completed,Medium,21,80764.19,13582,0.14,0,0.000,0.000,0.025,0,0,0,0,0,0,0,0,Low,No action,""
+C0079,Suresh Joshi,Bangalore,Software Engineer,92000,Completed,Medium,15,79785.17,13417,0.15,0,0.000,0.000,0.152,0,0,0,0,0,0,0,0,Low,No action,""
+C0042,Pallavi Kapoor,Ahmedabad,Accountant,70000,Completed,Low,18,79215.27,13321,0.19,0,0.000,0.060,0.068,0,0,0,0,0,0,0,0,Low,No action,""
+C0061,Suresh Saxena,Indore,HR Executive,67000,Completed,Low,23,78751.65,13243,0.20,0,0.000,0.012,0.035,0,0,0,0,0,0,0,0,Low,No action,""
+C0139,Siddharth Kulkarni,Ahmedabad,Trader,62000,Completed,Low,15,76012.63,12783,0.21,0,0.000,0.000,0.008,0,0,0,0,0,0,0,0,Low,No action,""
+C0007,Sahil Menon,Pune,Software Engineer,152000,Completed,Low,15,75240.33,12653,0.08,0,0.000,0.000,0.056,0,0,0,0,0,0,0,0,Low,No action,""
+C0195,Suresh Nair,Hyderabad,Consultant,180000,Completed,Low,16,73940.38,12434,0.07,0,0.000,0.000,0.218,0,0,0,0,0,0,0,0,Low,No action,""
+C0031,Yash Sharma,Pune,Sales Manager,117000,Completed,Low,14,72925.62,12263,0.10,0,0.000,0.000,0.128,0,0,0,0,0,0,0,0,Low,No action,""
+C0114,Kavya Khan,Bangalore,Consultant,111000,Completed,Low,14,72849.07,12251,0.11,0,0.000,0.000,0.274,0,0,0,0,0,0,0,0,Low,No action,""
+C0123,Arjun Mehta,Hyderabad,Data Analyst,93000,Completed,Low,18,71894.35,12090,0.13,0,0.000,0.000,0.016,0,0,0,0,0,0,0,0,Low,No action,""
+C0138,Tanvi Naidu,Bangalore,Consultant,179000,Completed,High,16,71729.69,12062,0.07,0,0.000,0.000,0.054,0,0,0,0,0,0,0,0,Low,No action,""
+C0054,Sneha Gupta,Hyderabad,Sales Manager,92000,Completed,Low,15,71716.02,12060,0.13,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0178,Yash Pillai,Delhi,Consultant,191000,Completed,Low,11,71685.35,12055,0.06,0,0.000,0.000,0.049,0,0,0,0,0,0,0,0,Low,No action,""
+C0127,Kavya Menon,Kolkata,Consultant,108000,Completed,Medium,18,71124.56,11961,0.11,0,0.000,0.000,0.044,0,0,0,0,0,0,0,0,Low,No action,""
+C0175,Pooja Khan,Bangalore,Consultant,135000,Completed,Low,15,71009.92,11941,0.09,0,0.000,0.000,0.097,0,0,0,0,0,0,0,0,Low,No action,""
+C0258,Mohit Pawar,Mumbai,Government Employee,71000,Completed,Low,23,70823.14,11910,0.17,0,0.000,0.000,0.034,0,0,0,0,0,0,0,0,Low,No action,""
+C0078,Vivaan Patil,Jaipur,Sales Manager,117000,Completed,Medium,13,70027.77,11776,0.10,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0271,Rahul Rao,Chennai,Data Analyst,103000,Completed,Low,20,69770.46,11733,0.11,0,0.000,0.019,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0179,Anjali Jain,Ahmedabad,Accountant,75000,Completed,Low,19,69536.41,11693,0.16,0,0.000,0.000,0.050,0,0,0,0,0,0,0,0,Low,No action,""
+C0241,Rohan Mehta,Pune,Accountant,74000,Completed,Low,19,69084.35,11617,0.16,0,0.000,0.000,0.114,0,0,0,0,0,0,0,0,Low,No action,""
+C0218,Deepak Rao,Kolkata,Software Engineer,80000,Completed,Medium,18,68269.22,11480,0.14,0,0.000,0.000,0.196,1,0,0,0,0,0,0,0,Low,No action,""
+C0176,Vivaan Das,Pune,Accountant,58000,Completed,Medium,17,68125.90,11456,0.20,0,0.000,0.000,0.166,0,0,0,0,0,0,0,0,Low,No action,""
+C0266,Pallavi Pillai,Pune,Accountant,59000,Completed,Low,20,67655.30,11377,0.19,0,0.000,0.086,0.014,0,0,0,0,0,0,0,0,Low,No action,""
+C0186,Sneha Naidu,Mumbai,Sales Manager,97000,Completed,Medium,16,66725.26,11221,0.12,0,0.000,0.000,0.127,0,0,0,0,0,0,0,0,Low,No action,""
+C0156,Siddharth Thakur,Lucknow,Bank Officer,75000,Completed,Medium,15,66135.12,11121,0.15,0,0.000,0.000,0.028,0,0,0,0,0,0,0,0,Low,No action,""
+C0219,Arjun Patil,Lucknow,Consultant,171000,Completed,Medium,17,65615.51,11034,0.06,0,0.000,0.000,0.225,0,0,0,0,0,0,0,0,Low,No action,""
+C0163,Pallavi Das,Lucknow,Software Engineer,140000,Completed,Medium,17,65133.70,10953,0.08,0,0.000,0.000,0.216,0,0,0,0,0,0,0,0,Low,No action,""
+C0026,Pranav Thakur,Bangalore,Sales Manager,119000,Completed,High,12,64947.98,10922,0.09,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0146,Varun Khan,Ahmedabad,Sales Manager,93000,Completed,Medium,19,64532.97,10852,0.12,0,0.000,0.000,0.104,0,0,0,0,0,0,0,0,Low,No action,""
+C0040,Shruti Gupta,Chennai,Government Employee,42000,Completed,Medium,28,64136.07,10785,0.26,1,0.036,0.000,0.184,0,0,0,0,0,0,0,0,Low,No action,""
+C0220,Abhishek Sharma,Hyderabad,Software Engineer,173000,Completed,Low,13,63096.19,10610,0.06,0,0.000,0.145,0.128,0,0,0,0,0,0,0,0,Low,No action,""
+C0252,Aditya Rao,Mumbai,Teacher,57000,Completed,Low,17,62385.58,10491,0.18,0,0.000,0.000,0.051,0,0,0,0,0,0,0,0,Low,No action,""
+C0154,Vivaan Jain,Mumbai,Sales Manager,67000,Completed,Low,17,62243.57,10467,0.16,0,0.000,0.107,0.175,0,0,0,0,0,0,0,0,Low,No action,""
+C0092,Sakshi Malhotra,Pune,Consultant,85000,Completed,High,22,62158.84,10453,0.12,0,0.000,0.000,0.177,0,0,0,0,0,0,0,0,Low,No action,""
+C0133,Rohan Pillai,Mumbai,Data Analyst,82000,Completed,Low,18,61680.52,10372,0.13,0,0.000,0.089,0.190,0,0,0,0,0,0,0,0,Low,No action,""
+C0153,Amit Naidu,Bangalore,Bank Officer,70000,Completed,Low,19,61451.27,10334,0.15,0,0.000,0.000,0.272,0,0,0,0,0,0,0,0,Low,No action,""
+C0141,Divya Shah,Delhi,Bank Officer,57000,Completed,Low,23,61200.80,10292,0.18,0,0.000,0.000,0.073,0,0,0,0,0,0,0,0,Low,No action,""
+C0177,Rahul Thakur,Chennai,Software Engineer,69000,Completed,Low,22,59230.38,9960,0.14,0,0.000,0.136,0.089,0,0,0,0,0,0,0,0,Low,No action,""
+C0229,Rahul Kapoor,Mumbai,Business Owner,92000,Completed,Low,17,58400.31,9821,0.11,0,0.000,0.078,0.108,0,0,0,0,0,0,0,0,Low,No action,""
+C0050,Pranav Bose,Bangalore,Sales Manager,76000,Completed,High,14,56758.40,9545,0.13,0,0.000,0.000,0.032,0,0,0,0,0,0,0,0,Low,No action,""
+C0236,Swati Malhotra,Chennai,Sales Manager,75000,Completed,Low,17,56301.96,9468,0.13,0,0.000,0.000,0.026,0,0,0,0,0,0,0,0,Low,No action,""
+C0292,Suresh Chatterjee,Chennai,Software Engineer,65000,Completed,Low,22,56104.46,9435,0.15,0,0.000,0.000,0.036,0,0,0,0,0,0,0,0,Low,No action,""
+C0117,Ishita Das,Lucknow,Data Analyst,106000,Completed,Low,15,55497.99,9333,0.09,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0171,Mohit Kulkarni,Indore,Trader,168000,Completed,High,13,54845.70,9223,0.05,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0056,Suresh Sharma,Mumbai,Business Owner,96000,Completed,Medium,20,54835.30,9221,0.10,0,0.000,0.127,0.183,1,0,0,0,0,0,0,0,Low,No action,""
+C0253,Vikas Thakur,Mumbai,Sales Manager,64000,Completed,Low,20,54740.04,9205,0.14,0,0.000,0.000,0.217,0,0,0,0,0,0,0,0,Low,No action,""
+C0299,Kavya Malhotra,Bangalore,Consultant,152000,Completed,Low,10,53872.21,9059,0.06,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0120,Rohan Gupta,Chennai,Software Engineer,96000,Completed,Low,16,53535.72,9003,0.09,0,0.000,0.042,0.169,0,0,0,0,0,0,0,0,Low,No action,""
+C0027,Priya Sharma,Delhi,Trader,191000,Completed,Medium,11,52229.14,8783,0.05,0,0.000,0.000,0.046,0,0,0,0,0,0,0,0,Low,No action,""
+C0199,Vikas Saxena,Kolkata,HR Executive,62000,Completed,Low,19,51590.28,8676,0.14,0,0.000,0.000,0.201,0,0,0,0,0,0,0,0,Low,No action,""
+C0276,Ishita Reddy,Chennai,Data Analyst,75000,Completed,Low,18,51410.05,8645,0.12,0,0.000,0.000,0.072,0,0,0,0,0,0,0,0,Low,No action,""
+C0285,Suresh Singh,Indore,HR Executive,39000,Completed,Low,14,51283.07,8624,0.22,0,0.000,0.000,0.219,1,0,0,0,0,0,0,0,Low,No action,""
+C0020,Rajesh Gupta,Lucknow,Data Analyst,74000,Completed,Low,21,51107.80,8594,0.12,1,0.048,0.000,0.051,0,0,0,0,0,0,0,0,Low,No action,""
+C0215,Varun Kulkarni,Jaipur,Sales Manager,92000,Completed,Low,17,50448.37,8484,0.09,0,0.000,0.000,0.047,0,0,0,0,0,0,0,0,Low,No action,""
+C0198,Akash Gupta,Chennai,Software Engineer,71000,Completed,Low,20,50332.35,8464,0.12,0,0.000,0.070,0.065,0,0,0,0,0,0,0,0,Low,No action,""
+C0238,Vivaan Pillai,Bangalore,Government Employee,68000,Completed,Low,17,49207.87,8275,0.12,0,0.000,0.089,0.121,0,0,0,0,0,0,0,0,Low,No action,""
+C0221,Neha Singh,Bangalore,Data Analyst,69000,Completed,Low,17,47932.92,8061,0.12,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0100,Siddharth Bose,Mumbai,Bank Officer,58000,Completed,Low,18,47875.32,8051,0.14,0,0.000,0.000,0.086,0,0,0,0,0,0,0,0,Low,No action,""
+C0041,Amit Deshmukh,Pune,Software Engineer,89000,Completed,Low,19,47789.22,8036,0.09,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0184,Vivaan Kulkarni,Mumbai,Software Engineer,98000,Completed,Medium,15,47539.84,7994,0.08,0,0.000,0.000,0.264,0,0,0,0,0,0,0,0,Low,No action,""
+C0282,Aditi Jain,Hyderabad,Data Analyst,90000,Completed,Low,11,46110.70,7754,0.09,0,0.000,0.103,0.073,0,0,0,0,0,0,0,0,Low,No action,""
+C0086,Gaurav Kapoor,Indore,Government Employee,76000,Completed,Medium,14,45889.98,7717,0.10,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0021,Rahul Gupta,Pune,HR Executive,62000,Completed,Low,17,45019.74,7571,0.12,0,0.000,0.000,0.112,0,0,0,0,0,0,0,0,Low,No action,""
+C0077,Ishita Saxena,Indore,Trader,90000,Completed,Low,17,44622.26,7504,0.08,0,0.000,0.090,0.024,0,0,0,0,0,0,0,0,Low,No action,""
+C0013,Sneha Bose,Mumbai,HR Executive,70000,Completed,Medium,17,44271.98,7445,0.11,0,0.000,0.000,0.061,0,0,0,0,0,0,0,0,Low,No action,""
+C0070,Abhishek Thakur,Bangalore,Accountant,62000,Completed,Medium,13,44180.29,7429,0.12,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0024,Aarav Pawar,Mumbai,Teacher,51000,Completed,High,16,44034.77,7405,0.15,0,0.000,0.077,0.114,0,0,0,0,0,0,0,0,Low,No action,""
+C0022,Gaurav Das,Ahmedabad,Bank Officer,61000,Completed,Low,21,43897.62,7382,0.12,1,0.048,0.028,0.254,0,0,0,0,0,0,0,0,Low,No action,""
+C0208,Kiran Malhotra,Nagpur,Sales Manager,64000,Completed,Medium,23,43855.11,7375,0.12,1,0.043,0.026,0.083,0,0,0,0,0,0,0,0,Low,No action,""
+C0268,Kiran Khan,Hyderabad,Freelancer,53000,Completed,High,16,43783.19,7363,0.14,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0297,Deepak Gupta,Mumbai,Teacher,58000,Completed,High,13,43154.60,7257,0.13,0,0.000,0.065,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0084,Aditi Thakur,Pune,Government Employee,58000,Completed,Low,13,43039.17,7238,0.12,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0076,Arjun Verma,Mumbai,Government Employee,54000,Completed,Low,20,42898.76,7214,0.13,0,0.000,0.000,0.088,0,0,0,0,0,0,0,0,Low,No action,""
+C0121,Pranav Kapoor,Lucknow,HR Executive,77000,Completed,Low,15,42833.92,7203,0.09,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0023,Swati Bhat,Hyderabad,Teacher,55000,Completed,Low,14,42208.40,7098,0.13,0,0.000,0.000,0.034,0,0,0,0,0,0,0,0,Low,No action,""
+C0161,Manoj Reddy,Delhi,Freelancer,56000,Completed,Medium,15,41640.47,7002,0.13,0,0.000,0.051,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0097,Arjun Chatterjee,Mumbai,Government Employee,44000,Completed,Medium,17,41418.41,6965,0.16,0,0.000,0.031,0.045,0,0,0,0,0,0,0,0,Low,No action,""
+C0255,Kiran Bose,Pune,HR Executive,39000,Completed,Low,25,41284.94,6943,0.18,0,0.000,0.000,0.181,0,0,0,0,0,0,0,0,Low,No action,""
+C0224,Ishita Menon,Bangalore,Bank Officer,50000,Completed,Low,14,41129.73,6916,0.14,0,0.000,0.000,0.178,0,0,0,0,0,0,0,0,Low,No action,""
+C0193,Yash Gupta,Nagpur,Freelancer,69000,Completed,High,14,40957.60,6888,0.10,0,0.000,0.000,0.044,0,0,0,0,0,0,0,0,Low,No action,""
+C0015,Tushar Joshi,Pune,HR Executive,45000,Completed,Medium,20,40637.46,6834,0.15,0,0.000,0.000,0.059,0,0,0,0,0,0,0,0,Low,No action,""
+C0038,Ishita Chatterjee,Nagpur,HR Executive,51000,Completed,Low,24,40241.14,6767,0.13,0,0.000,0.000,0.009,0,0,0,0,0,0,0,0,Low,No action,""
+C0247,Pooja Agarwal,Pune,Accountant,51000,Completed,Low,20,39922.85,6714,0.13,0,0.000,0.000,0.131,0,0,0,0,0,0,0,0,Low,No action,""
+C0239,Siddharth Jain,Hyderabad,Bank Officer,51000,Completed,Low,19,38957.56,6551,0.13,0,0.000,0.000,0.086,0,0,0,0,0,0,0,0,Low,No action,""
+C0278,Yash Singh,Bangalore,Accountant,46000,Completed,Low,23,38001.08,6390,0.14,0,0.000,0.026,0.072,0,0,0,0,0,0,0,0,Low,No action,""
+C0182,Pranav Kulkarni,Kolkata,Accountant,75000,Completed,Low,11,37962.31,6384,0.09,0,0.000,0.000,0.162,0,0,0,0,0,0,0,0,Low,No action,""
+C0006,Abhishek Naidu,Hyderabad,Consultant,82000,Completed,Low,15,37763.33,6350,0.08,0,0.000,0.000,0.193,0,0,0,0,0,0,0,0,Low,No action,""
+C0246,Priya Verma,Hyderabad,Sales Manager,61000,Completed,Low,14,37747.20,6348,0.10,0,0.000,0.000,0.265,0,0,0,0,0,0,0,0,Low,No action,""
+C0291,Priya Jain,Ahmedabad,Freelancer,31000,Completed,Low,19,37603.16,6323,0.20,0,0.000,0.000,0.137,0,0,0,0,0,0,0,0,Low,No action,""
+C0025,Sunita Thakur,Indore,Teacher,53000,Completed,Low,16,37288.51,6271,0.12,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0207,Nikhil Sharma,Lucknow,HR Executive,35000,Completed,Low,25,37116.45,6242,0.18,0,0.000,0.117,0.086,0,0,0,0,0,0,0,0,Low,No action,""
+C0214,Akash Patil,Kolkata,Business Owner,93000,Completed,High,12,36802.36,6189,0.07,0,0.000,0.000,0.131,0,0,0,0,0,0,0,0,Low,No action,""
+C0017,Deepak Singh,Kolkata,Accountant,48000,Completed,Low,16,36701.23,6172,0.13,0,0.000,0.000,0.128,0,0,0,0,0,0,0,0,Low,No action,""
+C0089,Meera Rao,Jaipur,Government Employee,47000,Completed,Medium,16,35679.05,6000,0.13,0,0.000,0.000,0.161,0,0,0,0,0,0,0,0,Low,No action,""
+C0088,Siddharth Chatterjee,Bangalore,Bank Officer,53000,Completed,Low,17,35641.78,5994,0.11,0,0.000,0.000,0.229,0,0,0,0,0,0,0,0,Low,No action,""
+C0103,Meera Kapoor,Kolkata,HR Executive,36000,Completed,Low,21,35585.38,5984,0.17,0,0.000,0.000,0.132,0,0,0,0,0,0,0,0,Low,No action,""
+C0167,Meera Patil,Mumbai,Freelancer,29000,Completed,Low,25,35579.39,5983,0.21,0,0.000,0.000,0.289,0,0,0,0,0,0,0,0,Low,No action,""
+C0003,Anita Gupta,Delhi,HR Executive,39000,Completed,Medium,10,35552.23,5979,0.15,0,0.000,0.000,0.147,0,0,0,0,0,0,0,0,Low,No action,""
+C0012,Aarav Gokhale,Delhi,Teacher,55000,Completed,Low,12,35499.01,5970,0.11,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0234,Mohit Jain,Bangalore,Teacher,52000,Completed,Low,14,35012.77,5888,0.11,0,0.000,0.120,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0028,Divya Agarwal,Pune,Government Employee,71000,Completed,Low,15,34306.39,5769,0.08,0,0.000,0.000,0.219,0,0,0,0,0,0,0,0,Low,No action,""
+C0254,Pallavi Khan,Hyderabad,Software Engineer,88000,Completed,High,14,34098.13,5734,0.07,0,0.000,0.000,0.095,1,0,0,0,0,0,0,0,Low,No action,""
+C0187,Vikas Joshi,Bangalore,Accountant,64000,Completed,Low,13,34035.61,5724,0.09,0,0.000,0.000,0.031,1,0,0,0,0,0,0,0,Low,No action,""
+C0039,Aditya Gokhale,Ahmedabad,Freelancer,79000,Completed,High,14,33493.53,5632,0.07,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0166,Riya Saxena,Mumbai,Business Owner,108000,Completed,Low,10,33461.66,5627,0.05,0,0.000,0.000,0.186,0,0,0,0,0,0,0,0,Low,No action,""
+C0181,Aditi Khan,Bangalore,Teacher,37000,Completed,Low,24,33232.82,5589,0.15,1,0.042,0.000,0.202,0,0,0,0,0,0,0,0,Low,No action,""
+C0294,Sakshi Deshmukh,Delhi,Sales Manager,62000,Completed,Medium,13,31954.44,5374,0.09,0,0.000,0.000,0.231,0,0,0,0,0,0,0,0,Low,No action,""
+C0155,Kavya Thakur,Lucknow,Accountant,40000,Completed,Low,16,31953.53,5373,0.13,0,0.000,0.000,0.063,0,0,0,0,0,0,0,0,Low,No action,""
+C0286,Tanvi Kulkarni,Nagpur,Government Employee,47000,Completed,Low,15,31537.50,5303,0.11,0,0.000,0.000,0.150,0,0,0,0,0,0,0,0,Low,No action,""
+C0101,Yash Malhotra,Kolkata,Accountant,70000,Completed,Low,13,30524.38,5133,0.07,0,0.000,0.105,0.240,0,0,0,0,0,0,0,0,Low,No action,""
+C0298,Meera Saxena,Chennai,Software Engineer,72000,Completed,Medium,13,30309.42,5097,0.07,0,0.000,0.000,0.094,0,0,0,0,0,0,0,0,Low,No action,""
+C0045,Rahul Patil,Bangalore,HR Executive,44000,Completed,Medium,26,30305.03,5096,0.12,0,0.000,0.000,0.236,0,0,0,0,0,0,0,0,Low,No action,""
+C0269,Arjun Reddy,Bangalore,HR Executive,49000,Completed,Low,18,28199.58,4742,0.10,0,0.000,0.000,0.088,0,0,0,0,0,0,0,0,Low,No action,""
+C0232,Riya Verma,Pune,Sales Manager,74000,Completed,Low,12,27682.48,4655,0.06,0,0.000,0.000,0.042,0,0,0,0,0,0,0,0,Low,No action,""
+C0200,Rahul Sharma,Pune,Government Employee,36000,Completed,High,14,27026.93,4545,0.13,0,0.000,0.000,0.018,0,0,0,0,0,0,0,0,Low,No action,""
+C0227,Karan Verma,Kolkata,Sales Manager,56000,Completed,Low,14,26663.01,4484,0.08,0,0.000,0.124,0.265,0,0,0,0,0,0,0,0,Low,No action,""
+C0058,Amit Nair,Mumbai,Bank Officer,71000,Completed,Low,13,26210.66,4408,0.06,0,0.000,0.000,0.056,0,0,0,0,0,0,0,0,Low,No action,""
+C0237,Anjali Verma,Delhi,Accountant,37000,Completed,Medium,16,25906.45,4357,0.12,0,0.000,0.056,0.028,0,0,0,0,0,0,0,0,Low,No action,""
+C0034,Anjali Pawar,Delhi,Accountant,34000,Completed,Low,19,25892.34,4354,0.13,0,0.000,0.000,0.151,0,0,0,0,0,0,0,0,Low,No action,""
+C0190,Amit Malhotra,Delhi,Government Employee,81000,Completed,Low,13,25534.78,4294,0.05,0,0.000,0.000,0.229,0,0,0,0,0,0,0,0,Low,No action,""
+C0143,Sahil Joshi,Delhi,Government Employee,83000,Completed,Low,14,24592.48,4136,0.05,0,0.000,0.000,0.229,0,0,0,0,0,0,0,0,Low,No action,""
+C0116,Divya Pillai,Chennai,Accountant,37000,Completed,Low,14,24033.86,4042,0.11,0,0.000,0.000,0.011,0,0,0,0,0,0,0,0,Low,No action,""
+C0265,Sunita Reddy,Pune,Software Engineer,64000,Completed,Low,13,23008.92,3869,0.06,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0113,Tushar Pawar,Delhi,HR Executive,40000,Completed,Low,15,22933.65,3857,0.10,0,0.000,0.000,0.122,0,0,0,0,0,0,0,0,Low,No action,""
+C0223,Pooja Singh,Delhi,Teacher,35000,Completed,Medium,16,22361.13,3760,0.11,0,0.000,0.063,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0273,Siddharth Saxena,Chennai,Teacher,30000,Completed,Low,15,22222.87,3737,0.12,0,0.000,0.000,0.048,0,0,0,0,0,0,0,0,Low,No action,""
+C0202,Deepak Patil,Mumbai,HR Executive,44000,Completed,Low,10,21736.99,3655,0.08,0,0.000,0.000,0.074,0,0,0,0,0,0,0,0,Low,No action,""
+C0217,Pooja Saxena,Bangalore,Bank Officer,56000,Completed,Low,17,21554.69,3625,0.06,0,0.000,0.000,0.044,0,0,0,0,0,0,0,0,Low,No action,""
+C0150,Sneha Sharma,Mumbai,Accountant,50000,Completed,Low,17,21554.38,3625,0.07,0,0.000,0.114,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0147,Riya Bose,Ahmedabad,Freelancer,21000,Completed,Low,15,20928.86,3519,0.17,0,0.000,0.000,0.175,0,0,0,0,0,0,0,0,Low,No action,""
+C0205,Vivaan Reddy,Pune,HR Executive,40000,Completed,Low,16,20086.69,3378,0.08,0,0.000,0.140,0.120,0,0,0,0,0,0,0,0,Low,No action,""
+C0212,Deepak Pawar,Jaipur,Accountant,57000,Completed,Low,13,19891.25,3345,0.06,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0068,Aditi Rao,Pune,Teacher,39000,Completed,Low,12,19437.10,3269,0.08,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0002,Sunita Agarwal,Mumbai,Freelancer,56000,Completed,Medium,15,19367.24,3257,0.06,0,0.000,0.000,0.061,0,0,0,0,0,0,0,0,Low,No action,""
+C0245,Anjali Iyer,Indore,Teacher,37000,Completed,Low,12,18282.00,3074,0.08,0,0.000,0.000,0.147,0,0,0,0,0,0,0,0,Low,No action,""
+C0280,Vikas Khan,Delhi,HR Executive,55000,Completed,Medium,10,17149.21,2884,0.05,0,0.000,0.000,0.106,0,0,0,0,0,0,0,0,Low,No action,""
+C0081,Abhishek Deshmukh,Mumbai,Government Employee,43000,Completed,Low,19,16070.96,2703,0.06,0,0.000,0.000,0.123,0,0,0,0,0,0,0,0,Low,No action,""
+C0162,Tushar Agarwal,Delhi,Freelancer,23000,Completed,Medium,14,12427.64,2090,0.09,0,0.000,0.000,0.207,1,0,0,0,0,0,0,0,Low,No action,""
+C0256,Aditya Kulkarni,Mumbai,Student,16000,Completed,Low,22,11318.24,1903,0.12,0,0.000,0.000,0.030,0,0,0,0,0,0,0,0,Low,No action,""
+C0197,Riya Agarwal,Bangalore,Government Employee,39000,Completed,Medium,9,10775.28,1812,0.05,0,0.000,0.000,0.000,0,0,0,0,0,0,0,0,Low,No action,""
+C0093,Divya Verma,Mumbai,Student,9000,Completed,Low,19,9611.96,1616,0.18,0,0.000,0.110,0.102,0,0,0,0,0,0,0,0,Low,No action,""
