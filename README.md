@@ -6,6 +6,8 @@ A PostgreSQL project on a simulated credit card portfolio: explore spend, then b
 
 ![Overview](docs/risk_overview.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Problem
 A card issuer wants to know which customers deserve a manual review. The signals sit in two tables: who the customer is (income, KYC status, onboarding risk label) and what they did (amount, category, country, time, status). The questions:
 1. How is spend spread across months, categories, cities and customers?
